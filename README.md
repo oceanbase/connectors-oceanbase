@@ -1,0 +1,2 @@
+# connectors-oceanbase
+基于es的connectors开源项目改造而来，主要是提供一个轻量级的数据迁移框架，复用现有的es的连接器，可以将数据迁移到oceanbase/seekdb。
