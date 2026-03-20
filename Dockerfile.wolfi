@@ -1,0 +1,7 @@
+FROM docker.elastic.co/wolfi/python:3.11-dev@sha256:2d8be86fa16edaff9094c0c5a3442dc0f15c0edd9c3b0809be50e128ce94bf41
+USER root
+COPY . /app
+WORKDIR /app
+RUN make clean install-package
+RUN ln -s app/connectors_service/.venv/bin /app/bin
+ENTRYPOINT []
