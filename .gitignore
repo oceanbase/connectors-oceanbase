@@ -1,0 +1,26 @@
+lib
+lib64
+dist
+include
+.coverage
+*.un~
+*.swp
+pyvenv.cfg
+*.egg-info
+__pycache__
+
+# real configurations
+config.yml
+app/connectors_service/config.yml
+
+# jetbrains files
+.idea
+*.iml
+.cli
+
+htmlcov
+.venv
+**/venv
+app/connectors_service/scripts/stack/connectors-config
+
+.python-version
